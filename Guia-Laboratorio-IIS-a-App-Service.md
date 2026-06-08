@@ -48,9 +48,9 @@ Ingresar a la VM del laboratorio y confirmar que el entorno esta listo.
   - Ingresa a `https://portal.azure.com`.
   - Inicia sesion con el correo con el que te registraste.
   - Confirma que puedes ver la suscripcion de Azure del laboratorio.
-7. Abre el Explorador de Windows.
-8. Ve a la ruta `C:\Tools`.
-9. Da doble clic en `AppServiceMigrationAssistant` para instalar la herramienta.
+7. En Edge, abre la URL `https://aka.ms/AppServiceMigrationAssistantInstaller`.
+8. Esto descarga el instalador de **App Service Migration Assistant**.
+9. Una vez descargado, ejecuta el instalador.
 
 
 ### Validacion explicita
@@ -59,7 +59,7 @@ Verifica que:
 - Edge abre y puedes navegar despues de omitir la configuracion inicial.
 - Puedes iniciar sesion en Azure Portal con tu correo registrado.
 - Ves la suscripcion de Azure del laboratorio.
-- La herramienta `AppServiceMigrationAssistant` queda instalada desde `C:\Tools`.
+- La herramienta `AppServiceMigrationAssistant` queda instalada desde el archivo descargado.
 
 ### Dependencia
 - Ninguna.
